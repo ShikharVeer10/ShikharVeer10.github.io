@@ -13,7 +13,6 @@ import GitHubActivity from './components/GitHubActivity';
 import Achievements from './components/Achievements';
 import Toolkit from './components/Toolkit';
 import Footer from './components/Footer';
-import ResumeModal from './components/ResumeModal';
 import { blogs } from './data';
 
 function getSlugFromPath() {
@@ -208,8 +207,6 @@ export default function App() {
         x={mousePos.x} 
         y={mousePos.y} 
       />
-
-      <ResumeModal />
     </>
   );
 }

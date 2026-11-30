@@ -2,7 +2,6 @@ import React, { useState, useEffect } from 'react';
 import { personalInfo } from '../data';
 import DecryptText from './DecryptText';
 import Highlights from './Highlights';
-import { openResumeModal } from './ResumeModal';
 import { FileDown } from 'lucide-react';
 
 export default function Intro({ theme, onToggleTheme }) {
@@ -52,15 +51,15 @@ export default function Intro({ theme, onToggleTheme }) {
         </div>
 
         {/* Resume Download Button */}
-        <button
-          type="button"
-          onClick={openResumeModal}
+        <a
+          href="/resume.pdf"
+          download="Shikhar_Veeramachineni_Resume.pdf"
           className="resume-btn"
           aria-label="Download Resume"
         >
           <FileDown size={14} />
           <span>Download Resume</span>
-        </button>
+        </a>
 
         {/* Live System Status Dashboard Widget */}
         <div className="status-widget">
