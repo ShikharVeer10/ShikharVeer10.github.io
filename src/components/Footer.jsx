@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
 import { personalInfo } from '../data';
+import { openResumeModal } from './ResumeModal';
 
 export default function Footer() {
   const [copied, setCopied] = useState(false);
