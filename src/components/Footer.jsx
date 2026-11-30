@@ -64,7 +64,7 @@ export default function Footer() {
         <div className="footer-nav">
           <a href={personalInfo.github} target="_blank" rel="noopener noreferrer">GitHub ↗</a>
           <a href={personalInfo.linkedin} target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
-          <a href="/resume.pdf" download="Shikhar_Veeramachineni_Resume.pdf">Resume ↓</a>
+          <a href="/resume.pdf" onClick={openResumeModal}>Resume ↓</a>
           <a href="#intro" className="footer-top-link">Back to top ↑</a>
         </div>
       </div>
