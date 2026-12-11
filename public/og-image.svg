@@ -44,7 +44,7 @@
   <!-- Bottom Website / Domain -->
   <g transform="translate(80, 495)">
     <rect width="320" height="46" rx="10" fill="#1E293B" stroke="#475569" stroke-width="1" />
-    <text x="24" y="30" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#A5B4FC">shikhar-veerdev.vercel.app</text>
+    <text x="24" y="30" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#A5B4FC">shikhar-veer.dev</text>
   </g>
 
   <!-- Bottom Right Portfolio Pill -->
