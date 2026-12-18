@@ -85,6 +85,7 @@ export const journey = {
     {
       company: "Cyient",
       role: "AI Engineer",
+      logo: "/logos/cyient.png",
       linkedin: "https://www.linkedin.com/company/cyient/",
       date: "December 2026 – Present",
       bullets: []
