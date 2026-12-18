@@ -9,6 +9,7 @@ import Work from './components/Work';
 import Publications from './components/Publications';
 import Journey from './components/Journey';
 import Blogs from './components/Blogs';
+import Projects, { ProjectFileModal, ProjectCaseStudy } from './components/Projects';
 import GitHubActivity from './components/GitHubActivity';
 import Achievements from './components/Achievements';
 import Toolkit from './components/Toolkit';
@@ -137,13 +138,20 @@ export default function App() {
   };
 
   const activeBlog = blogs.find((b) => b.slug === currentBlogSlug);
+  const [selectedRepoProject, setSelectedRepoProject] = useState(null);
+  const [activeCaseStudy, setActiveCaseStudy] = useState(null);
 
   return (
     <>
       {/* Dynamic Cursor Spotlight Grid Background */}
       <SpotlightBg />
 
-      {currentBlogSlug ? (
+      {activeCaseStudy ? (
+        <ProjectCaseStudy
+          project={activeCaseStudy}
+          onBack={() => setActiveCaseStudy(null)}
+        />
+      ) : currentBlogSlug ? (
         /* Dedicated Standalone Blog Post Page */
         <BlogPost 
           blog={activeBlog} 
@@ -174,6 +182,9 @@ export default function App() {
           {/* 5. Blogs (SlideForge & AetherMind) */}
           <Blogs onSelectBlog={handleSelectBlog} />
 
+          {/* 5b. Projects */}
+          <Projects onSelectProject={setSelectedRepoProject} />
+
           {/* 6. GitHub Contribution Activity */}
           <GitHubActivity username="ShikharVeer10" />
 
@@ -199,6 +210,16 @@ export default function App() {
       <ProjectDrawer 
         project={selectedProject}
         onClose={() => setSelectedProject(null)}
+      />
+
+      {/* Project File Modal for Projects Section */}
+      <ProjectFileModal
+        project={selectedRepoProject}
+        onClose={() => setSelectedRepoProject(null)}
+        onReadCaseStudy={(proj) => {
+          setSelectedRepoProject(null);
+          setActiveCaseStudy(proj);
+        }}
       />
 
       {/* Floating Mouse Preview Box */}
