@@ -83,6 +83,13 @@ export const projects = [
 export const journey = {
   experience: [
     {
+      company: "Cyient",
+      role: "AI Engineer",
+      linkedin: "https://www.linkedin.com/company/cyient/",
+      date: "December 2026 – Present",
+      bullets: []
+    },
+    {
       company: "Deloitte",
       role: "AI Intern",
       logo: "/logos/deloitte.png",
