@@ -1,4 +1,4 @@
-﻿export const personalInfo = {
+export const personalInfo = {
   name: "Shikhar Veeramachineni",
   title: "AI/ML & Backend Engineer",
   location: "Hyderabad, India",
@@ -9,7 +9,7 @@
   bio: "I build robust, validated backend APIs, stateful agentic workflows, and real-time computer vision inference systems. Specializing in strict Pydantic parsing and high-performance server structures.",
   manifesto: [
     "I work at the intersection of backend systems, machine learning pipelines, and structured API design.",
-    "My focus is on translating complex system requirements into scalable, validated codebases â€” putting data integrity and functional performance over marketing hype.",
+    "My focus is on translating complex system requirements into scalable, validated codebases — putting data integrity and functional performance over marketing hype.",
     "Open to AI/ML Engineering Roles from Summer 2027."
   ],
   availability: "Available from Summer 2027 for Full Time Roles"
@@ -24,7 +24,7 @@ export const stats = [
 export const projects = [
   {
     id: "emotio",
-    title: "Emotio â€” Multimodal Emotion & Sentiment AI",
+    title: "Emotio — Multimodal Emotion & Sentiment AI",
     tag: "NLP & Sentiment AI",
     year: "2025",
     desc: "A hybrid NLP system integrating text expression parsing with transformer-based sentiment classification.",
@@ -38,7 +38,7 @@ export const projects = [
   },
   {
     id: "unipath",
-    title: "UniPath â€” AI Graduate Admissions Intelligence Platform",
+    title: "UniPath — AI Graduate Admissions Intelligence Platform",
     tag: "Admissions Intelligence & RAG",
     year: "2025",
     desc: "AI admissions intelligence platform orchestrating applicant evaluations, dynamic university matching, and mock interview simulations.",
@@ -52,7 +52,7 @@ export const projects = [
   },
   {
     id: "traction",
-    title: "Traction AI â€” AI-Driven Revenue Operations Platform",
+    title: "Traction AI — AI-Driven Revenue Operations Platform",
     tag: "Revenue Operations",
     year: "2025",
     desc: "AI corporate planner translating a single text prompt into pitch decks and nine business documents.",
@@ -66,7 +66,7 @@ export const projects = [
   },
   {
     id: "synapsearena",
-    title: "SynapseArena â€” Multi-Agent AI Debate System",
+    title: "SynapseArena — Multi-Agent AI Debate System",
     tag: "AI Agents",
     year: "2025",
     desc: "A structured multi-agent debate arena where specialized AI agents argue opposing positions, synthesize evidence, and produce a verdict through a moderated workflow.",
@@ -87,7 +87,7 @@ export const journey = {
       role: "AI Engineer",
       logo: "/logos/cyient.png",
       linkedin: "https://www.linkedin.com/company/cyient/",
-      date: "December 2026 â€“ Present",
+      date: "December 2026 – Present",
       bullets: []
     },
     {
@@ -95,7 +95,7 @@ export const journey = {
       role: "AI Intern",
       logo: "/logos/deloitte.png",
       linkedin: "https://www.linkedin.com/company/deloitte/",
-      date: "May 2026 â€“ July 2026",
+      date: "May 2026 – July 2026",
       stat: {
         value: 35,
         prefix: "-",
@@ -114,7 +114,7 @@ export const journey = {
       role: "Summer Trainee",
       logo: "/logos/grant-thornton.jpeg",
       linkedin: "https://www.linkedin.com/company/grant-thornton-bharat-llp/",
-      date: "June 2025 â€“ July 2025",
+      date: "June 2025 – July 2025",
       stat: {
         value: 47,
         prefix: "+",
@@ -132,7 +132,7 @@ export const journey = {
       role: "AI Intern",
       logo: "/logos/coschoolai.jpeg",
       linkedin: "https://www.linkedin.com/company/coschoolai/",
-      date: "April 2023 â€“ June 2023",
+      date: "April 2023 – June 2023",
       stat: {
         value: 36,
         prefix: "-",
@@ -152,7 +152,7 @@ export const journey = {
       role: "B.Tech, Computer Science (AI & ML)",
       logo: "/logos/vit.jpg",
       linkedin: "https://www.linkedin.com/school/vellore-institute-of-technology/",
-      date: "Sept 2023 â€“ Aug 2027",
+      date: "Sept 2023 – Aug 2027",
       bullets: [
         "Specialization in Artificial Intelligence and Machine Learning.",
         "Coursework in deep learning, computer vision, natural language processing, and databases."
@@ -164,12 +164,12 @@ export const journey = {
       role: "Secondary & Senior Secondary Education",
       logo: "/logos/oakridge.png",
       linkedin: "https://www.linkedin.com/school/oakridge-international-school/",
-      date: "2011 â€“ 2023",
+      date: "2011 – 2023",
       bullets: [
-        "Built an early foundation in Python and MySQL â€” writing scripts before understanding why they worked, and breaking things to figure that out.",
+        "Built an early foundation in Python and MySQL — writing scripts before understanding why they worked, and breaking things to figure that out.",
         "Where structured thinking started: learning to decompose problems, reason through logic, and treat a blank editor as an invitation rather than an obstacle."
       ],
-      tagline: "The kind of school years that don't teach you what to build â€” but quietly wire the instinct to build it anyway."
+      tagline: "The kind of school years that don't teach you what to build — but quietly wire the instinct to build it anyway."
     }
   ]
 
@@ -222,7 +222,7 @@ export const statsInfo = [
 export const achievements = [
   {
     id: "postathon",
-    title: "3rd Place â€” VIT-AP Post-a-thon Hackathon",
+    title: "3rd Place — VIT-AP Post-a-thon Hackathon",
     date: "2025",
     organization: "VIT-AP University",
     details: [
@@ -442,7 +442,7 @@ export const caseStudyProjects = [
     github: "https://github.com/ShikharVeer10/TokenCompression",
     stack: ["PyTorch", "LLMLingua-2", "BitsAndBytes", "Qwen2.5-7B", "HuggingFace", "Google Colab"],
     heroWord: "Two-stage",
-    heroCaption: "PROMPT PRUNING â†’ KV-CACHE EVICTION",
+    heroCaption: "PROMPT PRUNING → KV-CACHE EVICTION",
     contributionHeading: "From bloated prompts to single-GPU decoding.",
     contributionBody: "I designed and benchmarked a two-stage inference prototype running Qwen/Qwen2.5-7B-Instruct in 4-bit NF4 precision. The pipeline integrates LLMLingua-2 before generation and a SnapKV-inspired KV-cache eviction hook during decoding to preserve attention sinks, recent tokens, and heavy hitters.",
     problemHeading: "Long contexts starve GPU memory.",
@@ -488,7 +488,7 @@ export const caseStudyProjects = [
     github: "https://github.com/ShikharVeer10/Quantization_and_Pruning/blob/main/Master_Quantization_and_Pruning_Colab.ipynb",
     stack: ["PyTorch", "DistilBERT", "INT8 / INT4", "L1/L2 Pruning", "Gradio", "Google Colab"],
     heroWord: "Measured",
-    heroCaption: "PRUNING Ã— PRECISION BENCHMARK",
+    heroCaption: "PRUNING × PRECISION BENCHMARK",
     contributionHeading: "From dense baselines to compressed trade-offs.",
     contributionBody: "I built the full evaluation suite comparing local L1 unstructured, global L1 unstructured, structured L2 row/channel, and random pruning alongside FP32, FP16, dynamic INT8, and simulated per-channel INT4 precision across sparsity levels from 0% to 75%.",
     problemHeading: "Compression numbers rarely tell the full story.",
