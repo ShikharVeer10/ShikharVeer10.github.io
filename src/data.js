@@ -1,4 +1,4 @@
-export const personalInfo = {
+﻿export const personalInfo = {
   name: "Shikhar Veeramachineni",
   title: "AI/ML & Backend Engineer",
   location: "Hyderabad, India",
@@ -9,7 +9,7 @@ export const personalInfo = {
   bio: "I build robust, validated backend APIs, stateful agentic workflows, and real-time computer vision inference systems. Specializing in strict Pydantic parsing and high-performance server structures.",
   manifesto: [
     "I work at the intersection of backend systems, machine learning pipelines, and structured API design.",
-    "My focus is on translating complex system requirements into scalable, validated codebases — putting data integrity and functional performance over marketing hype.",
+    "My focus is on translating complex system requirements into scalable, validated codebases â€” putting data integrity and functional performance over marketing hype.",
     "Open to AI/ML Engineering Roles from Summer 2027."
   ],
   availability: "Available from Summer 2027 for Full Time Roles"
@@ -24,7 +24,7 @@ export const stats = [
 export const projects = [
   {
     id: "emotio",
-    title: "Emotio — Multimodal Emotion & Sentiment AI",
+    title: "Emotio â€” Multimodal Emotion & Sentiment AI",
     tag: "NLP & Sentiment AI",
     year: "2025",
     desc: "A hybrid NLP system integrating text expression parsing with transformer-based sentiment classification.",
@@ -38,7 +38,7 @@ export const projects = [
   },
   {
     id: "unipath",
-    title: "UniPath — AI Graduate Admissions Intelligence Platform",
+    title: "UniPath â€” AI Graduate Admissions Intelligence Platform",
     tag: "Admissions Intelligence & RAG",
     year: "2025",
     desc: "AI admissions intelligence platform orchestrating applicant evaluations, dynamic university matching, and mock interview simulations.",
@@ -52,7 +52,7 @@ export const projects = [
   },
   {
     id: "traction",
-    title: "Traction AI — AI-Driven Revenue Operations Platform",
+    title: "Traction AI â€” AI-Driven Revenue Operations Platform",
     tag: "Revenue Operations",
     year: "2025",
     desc: "AI corporate planner translating a single text prompt into pitch decks and nine business documents.",
@@ -66,7 +66,7 @@ export const projects = [
   },
   {
     id: "synapsearena",
-    title: "SynapseArena — Multi-Agent AI Debate System",
+    title: "SynapseArena â€” Multi-Agent AI Debate System",
     tag: "AI Agents",
     year: "2025",
     desc: "A structured multi-agent debate arena where specialized AI agents argue opposing positions, synthesize evidence, and produce a verdict through a moderated workflow.",
@@ -87,7 +87,7 @@ export const journey = {
       role: "AI Engineer",
       logo: "/logos/cyient.png",
       linkedin: "https://www.linkedin.com/company/cyient/",
-      date: "December 2026 – Present",
+      date: "December 2026 â€“ Present",
       bullets: []
     },
     {
@@ -95,7 +95,7 @@ export const journey = {
       role: "AI Intern",
       logo: "/logos/deloitte.png",
       linkedin: "https://www.linkedin.com/company/deloitte/",
-      date: "May 2026 – July 2026",
+      date: "May 2026 â€“ July 2026",
       stat: {
         value: 35,
         prefix: "-",
@@ -114,7 +114,7 @@ export const journey = {
       role: "Summer Trainee",
       logo: "/logos/grant-thornton.jpeg",
       linkedin: "https://www.linkedin.com/company/grant-thornton-bharat-llp/",
-      date: "June 2025 – July 2025",
+      date: "June 2025 â€“ July 2025",
       stat: {
         value: 47,
         prefix: "+",
@@ -132,7 +132,7 @@ export const journey = {
       role: "AI Intern",
       logo: "/logos/coschoolai.jpeg",
       linkedin: "https://www.linkedin.com/company/coschoolai/",
-      date: "April 2023 – June 2023",
+      date: "April 2023 â€“ June 2023",
       stat: {
         value: 36,
         prefix: "-",
@@ -152,7 +152,7 @@ export const journey = {
       role: "B.Tech, Computer Science (AI & ML)",
       logo: "/logos/vit.jpg",
       linkedin: "https://www.linkedin.com/school/vellore-institute-of-technology/",
-      date: "Sept 2023 – Aug 2027",
+      date: "Sept 2023 â€“ Aug 2027",
       bullets: [
         "Specialization in Artificial Intelligence and Machine Learning.",
         "Coursework in deep learning, computer vision, natural language processing, and databases."
@@ -164,12 +164,12 @@ export const journey = {
       role: "Secondary & Senior Secondary Education",
       logo: "/logos/oakridge.png",
       linkedin: "https://www.linkedin.com/school/oakridge-international-school/",
-      date: "2011 – 2023",
+      date: "2011 â€“ 2023",
       bullets: [
-        "Built an early foundation in Python and MySQL — writing scripts before understanding why they worked, and breaking things to figure that out.",
+        "Built an early foundation in Python and MySQL â€” writing scripts before understanding why they worked, and breaking things to figure that out.",
         "Where structured thinking started: learning to decompose problems, reason through logic, and treat a blank editor as an invitation rather than an obstacle."
       ],
-      tagline: "The kind of school years that don't teach you what to build — but quietly wire the instinct to build it anyway."
+      tagline: "The kind of school years that don't teach you what to build â€” but quietly wire the instinct to build it anyway."
     }
   ]
 
@@ -222,7 +222,7 @@ export const statsInfo = [
 export const achievements = [
   {
     id: "postathon",
-    title: "3rd Place — VIT-AP Post-a-thon Hackathon",
+    title: "3rd Place â€” VIT-AP Post-a-thon Hackathon",
     date: "2025",
     organization: "VIT-AP University",
     details: [
@@ -231,7 +231,6 @@ export const achievements = [
     ]
   }
 ];
-
 
 export const blogs = [
   {
@@ -427,5 +426,146 @@ export const blogs = [
         ]
       }
     ]
+  }
+];
+
+export const caseStudyProjects = [
+  {
+    slug: "token-compression",
+    title: "TokenCompression",
+    category: "LLM INFERENCE OPTIMIZATION",
+    year: "2026",
+    summary: "Two-stage long-context inference pipeline combining prompt compression and KV-cache eviction for Qwen2.5-7B-Instruct on a single GPU.",
+    roleTitle: "ML Systems & Inference Engineering",
+    roleSummary: "I built a notebook-based experimental pipeline that chains LLMLingua-2 prompt compression with a SnapKV-inspired attention hook to cut memory and decoding cost on long contexts.",
+    focus: "Long-context efficiency & KV-cache compression",
+    github: "https://github.com/ShikharVeer10/TokenCompression",
+    stack: ["PyTorch", "LLMLingua-2", "BitsAndBytes", "Qwen2.5-7B", "HuggingFace", "Google Colab"],
+    heroWord: "Two-stage",
+    heroCaption: "PROMPT PRUNING â†’ KV-CACHE EVICTION",
+    contributionHeading: "From bloated prompts to single-GPU decoding.",
+    contributionBody: "I designed and benchmarked a two-stage inference prototype running Qwen/Qwen2.5-7B-Instruct in 4-bit NF4 precision. The pipeline integrates LLMLingua-2 before generation and a SnapKV-inspired KV-cache eviction hook during decoding to preserve attention sinks, recent tokens, and heavy hitters.",
+    problemHeading: "Long contexts starve GPU memory.",
+    problemBody: "Long prompts inflate both prefill compute and KV-cache memory linearly with sequence length. On a single consumer or Colab GPU, fitting 7B+ instruction models with long inputs requires reducing redundant tokens both before the forward pass and inside the attention cache.",
+    decisionsHeading: "Compress before and during generation.",
+    decisions: [
+      {
+        num: "01",
+        title: "Quantize the base model.",
+        text: "4-bit NF4 loading via BitsAndBytes keeps Qwen2.5-7B-Instruct resident on a single GPU with headroom for long-context benchmarking."
+      },
+      {
+        num: "02",
+        title: "Prune low-value prompt tokens.",
+        text: "LLMLingua-2 removes redundant prompt content before generation with configurable compression ratios."
+      },
+      {
+        num: "03",
+        title: "Evict stale KV-cache entries.",
+        text: "A SnapKV-inspired attention hook retains attention sinks, recent window tokens, and selected heavy-hitter tokens during decoding."
+      },
+      {
+        num: "04",
+        title: "Package as a reproducible notebook.",
+        text: "Setup, model loading, inference, benchmarking, and visualizations live together in a single self-contained Colab notebook."
+      }
+    ],
+    workflowSteps: ["Long prompt input", "LLMLingua-2 + KV eviction", "Single-GPU inference"],
+    resultLabel: "Two-stage",
+    resultHeading: "End-to-end compression in one notebook.",
+    resultBody: "The prototype evaluates prompt compression and KV-cache eviction side by side on Qwen2.5-7B-Instruct, making latency and memory trade-offs directly measurable on a single GPU.",
+    tools: ["PyTorch", "LLMLingua-2", "BitsAndBytes", "Qwen2.5-7B-Instruct", "HuggingFace Transformers", "Google Colab"]
+  },
+  {
+    slug: "quantization-and-pruning",
+    title: "Quantization and Pruning",
+    category: "MODEL COMPRESSION RESEARCH",
+    year: "2026",
+    summary: "Empirical study measuring how pruning and reduced precision affect DistilBERT's contextual predictions, embeddings, storage, and CPU latency.",
+    roleTitle: "Empirical ML Research & Benchmarking",
+    roleSummary: "I ran a systematic evaluation across pruning strategies, bit-widths, and sparsity levels on distilbert-base-uncased, measuring task quality, embedding drift, model size, and CPU latency.",
+    focus: "Quantization, pruning & sparse distillation",
+    github: "https://github.com/ShikharVeer10/Quantization_and_Pruning/blob/main/Master_Quantization_and_Pruning_Colab.ipynb",
+    stack: ["PyTorch", "DistilBERT", "INT8 / INT4", "L1/L2 Pruning", "Gradio", "Google Colab"],
+    heroWord: "Measured",
+    heroCaption: "PRUNING Ã— PRECISION BENCHMARK",
+    contributionHeading: "From dense baselines to compressed trade-offs.",
+    contributionBody: "I built the full evaluation suite comparing local L1 unstructured, global L1 unstructured, structured L2 row/channel, and random pruning alongside FP32, FP16, dynamic INT8, and simulated per-channel INT4 precision across sparsity levels from 0% to 75%.",
+    problemHeading: "Compression numbers rarely tell the full story.",
+    problemBody: "Shrinking a transformer looks good on disk, but practitioners need to know where contextual accuracy breaks down, how much 768-dimensional embeddings drift, and whether sparsity actually translates to lower median and p95 CPU latency.",
+    decisionsHeading: "Evaluate quality, geometry, and systems together.",
+    decisions: [
+      {
+        num: "01",
+        title: "Compare four pruning methods.",
+        text: "Local L1, global L1, structured L2 row/channel, and random unstructured pruning are tested across 0%, 15%, 30%, 45%, 60%, and 75% sparsity."
+      },
+      {
+        num: "02",
+        title: "Sweep precision formats.",
+        text: "Dense FP32 baselines are measured against FP16, dynamic INT8, and simulated per-channel INT4 quantization."
+      },
+      {
+        num: "03",
+        title: "Track representation stability.",
+        text: "Cosine similarity between dense and compressed 768-dimensional mean-pooled embeddings captures semantic drift alongside top-1/top-5 masked-token accuracy."
+      },
+      {
+        num: "04",
+        title: "Recover with sparse distillation.",
+        text: "Layer sensitivity analysis and sparse knowledge distillation at 45% global L1 sparsity test whether lost accuracy can be restored, paired with an interactive Gradio dashboard."
+      }
+    ],
+    workflowSteps: ["DistilBERT FP32 baseline", "Pruning & precision sweep", "Quality + latency metrics"],
+    resultLabel: "Measured",
+    resultHeading: "A clear map of compression trade-offs.",
+    resultBody: "The study pairs linguistic probes, embedding cosine similarity, serialized size, and median/p95 CPU latency in one reproducible notebook and interactive Gradio explorer.",
+    tools: ["PyTorch", "HuggingFace", "DistilBERT", "Dynamic INT8", "Knowledge Distillation", "Gradio", "Matplotlib"]
+  },
+  {
+    slug: "sales-rl-agent",
+    title: "SalesRLAgent",
+    category: "REINFORCEMENT LEARNING",
+    year: "2026",
+    summary: "Risk-sensitive distributional actor-critic for sales dialogue control with a synthetic simulator, benchmarking suite, and inference CLI.",
+    roleTitle: "RL Systems & Simulation Engineering",
+    roleSummary: "I implemented a script-driven distributional actor-critic pipeline with a synthetic sales simulator, training loops, CPU-friendly benchmarking, checkpoint utilities, and paper figures.",
+    focus: "Distributional RL & dialogue control",
+    github: "https://github.com/ShikharVeer10/SalesRLAgent",
+    stack: ["Python", "PyTorch", "Distributional RL", "Actor-Critic", "Benchmarking", "LaTeX"],
+    heroWord: "Risk-aware",
+    heroCaption: "DISTRIBUTIONAL ACTOR-CRITIC",
+    contributionHeading: "From synthetic simulator to trained policy.",
+    contributionBody: "I built the core simulator and training framework comparing scalar and distributional actor-critic controllers for multi-turn sales dialogues, complete with evaluation scripts, JSON artifact logging, architecture figure generation, and a LaTeX paper.",
+    problemHeading: "Average reward hides bad dialogue outcomes.",
+    problemBody: "Standard scalar RL optimizes expected return, which can ignore downside variance in high-stakes sales conversations. Modelling the full return distribution enables risk-sensitive action selection under uncertainty.",
+    decisionsHeading: "Separate core logic, training, and benchmarking.",
+    decisions: [
+      {
+        num: "01",
+        title: "Centralize the RL core.",
+        text: "sales_rl_core.py houses the synthetic simulator, scalar and distributional models, training loops, evaluation helpers, plotting, and checkpointing."
+      },
+      {
+        num: "02",
+        title: "Support risk-sensitive control.",
+        text: "train_sales_rl_agent.py trains both scalar and distributional actor-critic policies and saves reproducible checkpoints and metric histories."
+      },
+      {
+        num: "03",
+        title: "Ship a manual inference CLI.",
+        text: "use_sales_rl_agent.py loads checkpoints to score hand-crafted states (sample_state.json) or run simulator test rollouts."
+      },
+      {
+        num: "04",
+        title: "Benchmark on CPU.",
+        text: "run_sales_benchmark.py executes CPU-friendly benchmarks and exports structured JSON artifacts and publication figures."
+      }
+    ],
+    workflowSteps: ["Synthetic sales state", "Distributional critic", "Risk-sensitive action"],
+    resultLabel: "Risk-aware",
+    resultHeading: "Reproducible RL dialogue benchmarking.",
+    resultBody: "A clean, script-driven codebase connects simulator rollouts, checkpointed actor-critic training, inference scoring, and paper-ready benchmark figures.",
+    tools: ["Python", "PyTorch", "NumPy", "Matplotlib", "JSON Artifacts", "LaTeX"]
   }
 ];

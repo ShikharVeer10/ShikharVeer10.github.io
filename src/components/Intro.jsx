@@ -1,11 +1,23 @@
-import React, { useState, useEffect } from 'react';
-import { personalInfo } from '../data';
+import React, { useState, useEffect, useRef } from 'react';
+import { personalInfo, caseStudyProjects } from '../data';
 import DecryptText from './DecryptText';
 import Highlights from './Highlights';
-import { FileDown } from 'lucide-react';
+import { FileDown, ChevronDown } from 'lucide-react';
 
-export default function Intro({ theme, onToggleTheme }) {
+export default function Intro({ theme, onToggleTheme, onOpenProjectFile }) {
   const [timeStr, setTimeStr] = useState('--:--:-- IST');
+  const [projectsOpen, setProjectsOpen] = useState(false);
+  const dropdownRef = useRef(null);
+
+  useEffect(() => {
+    const handleClickOutside = (e) => {
+      if (dropdownRef.current && !dropdownRef.current.contains(e.target)) {
+        setProjectsOpen(false);
+      }
+    };
+    document.addEventListener('mousedown', handleClickOutside);
+    return () => document.removeEventListener('mousedown', handleClickOutside);
+  }, []);
 
   // Real-time ticking clock aligned with Indian Standard Time
   useEffect(() => {
@@ -48,6 +60,36 @@ export default function Intro({ theme, onToggleTheme }) {
           <a href={personalInfo.github} target="_blank" rel="noopener noreferrer">GitHub</a>
           <a href={personalInfo.linkedin} target="_blank" rel="noopener noreferrer">LinkedIn</a>
           <a href="#blogs">Blogs</a>
+          <div className="sidebar-projects-wrap" ref={dropdownRef}>
+            <button
+              type="button"
+              className={`sidebar-projects-trigger ${projectsOpen ? 'is-open' : ''}`}
+              onClick={() => setProjectsOpen((prev) => !prev)}
+              aria-expanded={projectsOpen}
+              aria-haspopup="listbox"
+            >
+              <span>Projects</span>
+              <ChevronDown size={14} className="sidebar-projects-chevron" />
+            </button>
+            {projectsOpen && (
+              <div className="sidebar-projects-dropdown" role="listbox" aria-label="Case study projects">
+                {caseStudyProjects.map((proj) => (
+                  <button
+                    key={proj.slug}
+                    type="button"
+                    role="option"
+                    className="sidebar-projects-item"
+                    onClick={() => {
+                      setProjectsOpen(false);
+                      if (onOpenProjectFile) onOpenProjectFile(proj);
+                    }}
+                  >
+                    {proj.title}
+                  </button>
+                ))}
+              </div>
+            )}
+          </div>
         </div>
 
         {/* Resume Download Button */}
